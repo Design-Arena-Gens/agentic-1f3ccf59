@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --panel: #252526;
+  --bg: #1e1e1e;
+  --border: #3c3c3c;
+  --accent: #0e639c;
+}
+
+* { box-sizing: border-box; }
+html, body, #__next { height: 100%; }
+
+.vscode-frame {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.btn {
+  @apply px-3 py-1 rounded border border-vscodeBorder bg-vscodePanel hover:bg-neutral-800 text-sm;
+}
+
+.toolbar-btn {
+  @apply inline-flex items-center gap-2 px-2 py-1 border border-vscodeBorder rounded hover:bg-neutral-800;
+}
